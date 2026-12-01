@@ -32,7 +32,7 @@ def main() -> None:
     st.set_page_config(page_title="PhishGuard", page_icon="🛡️", layout="wide",
                        initial_sidebar_state="expanded")
     theme.inject()
-    st.sidebar.title("🛡️ PhishGuard")
+    st.sidebar.title("PhishGuard")
     st.sidebar.caption("Phishing, spam and safe-link triage")
     _model_badge()
     requested = str(st.query_params.get("page", "")).strip().title()

@@ -71,8 +71,8 @@ PHISHING_THRESHOLD = 0.70                     # >= -> PHISHING (red)
 SUSPICIOUS_THRESHOLD = 0.50                   # >= -> SUSPICIOUS (amber)
 SPAM_THRESHOLD = 0.70
 
-VERDICT_COLORS = {"PHISHING": "#ff3b3b", "SUSPICIOUS": "#ffb020",
-                  "SPAM": "#ff8c42", "SAFE": "#22e07a"}
+VERDICT_COLORS = {"PHISHING": "#ff4d6d", "SUSPICIOUS": "#ffc247",
+                  "SPAM": "#ff9a5c", "SAFE": "#35e59b"}
 
 # --------------------------------------------------------------------------- #
 # Input handling (FR-F6)
