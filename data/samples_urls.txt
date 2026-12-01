@@ -1,0 +1,37 @@
+# PhishGuard — Sample URLs for Viva Demo
+# Format: one URL per line.
+# Expected verdict is in the comment above each block — DO NOT show this to the model.
+
+# ===== PHISHING (5) =====
+
+# Typosquatted brand + hyphen-heavy host
+http://paypa1-secure-login.com/verify-account
+
+# IP address as host instead of a domain
+http://192.168.45.122/login.php?user=admin
+
+# Typo of 'microsoft' + heavily abused .tk TLD
+http://microsft-account-secure.tk/recover
+
+# Brand impersonation, hyphen-heavy, urgency in hostname
+http://apple-id-verification-required-now.com/auth
+
+# Brand placed as subdomain of an attacker-controlled .ru domain (subdomain spoof)
+http://bankofamerica.com.secure-login-portal.ru/account
+
+# ===== SAFE (5) =====
+
+# Legitimate GitHub URL, HTTPS, well-known domain
+https://www.github.com/microsoft/vscode
+
+# Legitimate Google Docs URL
+https://docs.google.com/document/d/1abc/edit
+
+# Established news site, HTTPS
+https://www.bbc.com/news/technology
+
+# Legitimate developer Q&A site
+https://stackoverflow.com/questions/12345/python-list-comprehension
+
+# Standard LinkedIn profile URL
+https://www.linkedin.com/in/some-profile

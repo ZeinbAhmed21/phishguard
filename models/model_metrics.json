@@ -1,0 +1,166 @@
+{
+  "winner": "logistic_regression",
+  "trained_at": "2026-12-01T19:46:15+00:00",
+  "random_state": 42,
+  "dataset": {
+    "primary_rows": 18634,
+    "sms_rows": 5574,
+    "rows_loaded": 24208,
+    "duplicates_removed": 2003,
+    "gold_overlap_removed": 1,
+    "rows_used": 22191,
+    "class_counts": {
+      "safe": 15160,
+      "phishing": 6435,
+      "spam": 596
+    },
+    "train_rows": 17752,
+    "test_rows": 4439
+  },
+  "cv": {
+    "logistic_regression": {
+      "mean": 0.9604676797379469,
+      "std": 0.0012915199857666813,
+      "folds": [
+        0.961145527896148,
+        0.9610567737349762,
+        0.9590419489958777,
+        0.9588905272543743,
+        0.9622036208083582
+      ],
+      "seconds": 0
+    },
+    "naive_bayes": {
+      "mean": 0.9507134826331924,
+      "std": 0.00283461376811491,
+      "folds": [
+        0.9479812541699544,
+        0.9538664225720099,
+        0.9477894915421077,
+        0.954319495512632,
+        0.9496107493692579
+      ],
+      "seconds": 0
+    },
+    "random_forest": {
+      "mean": 0.9507431500254814,
+      "std": 0.0024542937808109027,
+      "folds": [
+        0.9542340274692184,
+        0.947085923926124,
+        0.9501687348992272,
+        0.949707839290685,
+        0.9525192245421525
+      ],
+      "seconds": 0
+    }
+  },
+  "test": {
+    "accuracy": 0.964181121874296,
+    "macro_f1": 0.9320677419147324,
+    "weighted_f1": 0.9639328239436732,
+    "per_class": {
+      "phishing": {
+        "precision": 0.9683441558441559,
+        "recall": 0.9269619269619269,
+        "f1": 0.9472012703453752,
+        "support": 1287
+      },
+      "safe": {
+        "precision": 0.9647819063004847,
+        "recall": 0.9845037916254533,
+        "f1": 0.9745430809399478,
+        "support": 3033
+      },
+      "spam": {
+        "precision": 0.9017857142857143,
+        "recall": 0.8487394957983193,
+        "f1": 0.8744588744588745,
+        "support": 119
+      }
+    },
+    "confusion_matrix": [
+      [
+        1193,
+        93,
+        1
+      ],
+      [
+        37,
+        2986,
+        10
+      ],
+      [
+        2,
+        16,
+        101
+      ]
+    ],
+    "labels": [
+      "phishing",
+      "safe",
+      "spam"
+    ],
+    "classification_report": {
+      "phishing": {
+        "precision": 0.9683441558441559,
+        "recall": 0.9269619269619269,
+        "f1-score": 0.9472012703453752,
+        "support": 1287.0
+      },
+      "safe": {
+        "precision": 0.9647819063004847,
+        "recall": 0.9845037916254533,
+        "f1-score": 0.9745430809399478,
+        "support": 3033.0
+      },
+      "spam": {
+        "precision": 0.9017857142857143,
+        "recall": 0.8487394957983193,
+        "f1-score": 0.8744588744588745,
+        "support": 119.0
+      },
+      "accuracy": 0.964181121874296,
+      "macro avg": {
+        "precision": 0.9449705921434517,
+        "recall": 0.9200684047952331,
+        "f1-score": 0.9320677419147324,
+        "support": 4439.0
+      },
+      "weighted avg": {
+        "precision": 0.9641259180853342,
+        "recall": 0.964181121874296,
+        "f1-score": 0.9639328239436732,
+        "support": 4439.0
+      }
+    }
+  },
+  "tfidf": {
+    "vocab_size": 20000,
+    "params": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true,
+      "strip_accents": "unicode",
+      "lowercase": false,
+      "token_pattern": "[^\\s]+"
+    }
+  },
+  "model_params": {
+    "max_iter": 1000,
+    "C": 1.0,
+    "class_weight": "balanced",
+    "solver": "liblinear"
+  },
+  "thresholds": {
+    "phishing": 0.7,
+    "suspicious": 0.5,
+    "spam": 0.7
+  },
+  "training_seconds": 21.3
+}

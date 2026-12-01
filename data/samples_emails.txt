@@ -1,0 +1,141 @@
+# PhishGuard — Sample Emails for Viva Demo
+# Format: each block is one email separated by "=====".
+# Expected verdict is in the comment header — DO NOT show this to the model.
+
+# ===== PHISHING (4) =====
+
+[PHISHING — expected]
+Subject: URGENT: Account Suspension Notice
+From: security@paypa1-support.com
+
+Dear Customer,
+
+We have detected suspicious activity on your PayPal account and have temporarily suspended it for your security. To restore access, you must verify your identity within the next 24 hours by clicking the link below:
+
+http://paypa1-secure-login.com/verify
+
+Failure to act will result in permanent account closure and forfeiture of any remaining balance.
+
+PayPal Security Team
+
+=====
+
+[PHISHING — expected]
+Subject: Microsoft 365 — Unusual Sign-in from Lagos, Nigeria
+From: account-team@microsft-security.tk
+
+We noticed a sign-in to your Microsoft 365 account from an unfamiliar location (Lagos, Nigeria) at 03:42 UTC.
+
+If this was NOT you, please secure your account immediately by clicking here:
+http://microsft-account-secure.tk/login
+
+You have 48 hours to confirm before your account is locked.
+
+— The Microsoft Account Team
+
+=====
+
+[PHISHING — expected]
+Subject: Final Notice — Tax Refund of $2,847.31 Pending
+From: irs-refunds@us-tax-gov-refund.org
+
+Internal Revenue Service
+
+Our records indicate you are owed a federal tax refund of $2,847.31. To process this payment, please confirm your bank details and social security number via the secure form below:
+
+https://us-tax-gov-refund.org/claim/REF-2024-88341
+
+This offer expires in 72 hours. Failure to claim will void the refund.
+
+=====
+
+[PHISHING — expected]
+Subject: Your DHL package is being held — action required
+From: notify@dhl-delivery-update.xyz
+
+Your package (tracking #DHL884930182) could not be delivered due to an unpaid customs fee of $2.99.
+
+Update your delivery preferences and pay the fee here to release the package:
+http://dhl-delivery-update.xyz/pay
+
+Package will be returned to sender in 24 hours if no action is taken.
+
+# ===== SAFE (3) =====
+
+[SAFE — expected]
+Subject: Project sync tomorrow at 10am
+From: sara.malek@yourcompany.com
+
+Hi team,
+
+Quick reminder — our project sync is tomorrow at 10:00 AM in the small conference room. Agenda attached.
+
+Let me know if you need to reschedule.
+
+Thanks,
+Sara
+
+=====
+
+[SAFE — expected]
+Subject: Your Amazon order has shipped
+From: shipment-tracking@amazon.com
+
+Hello,
+
+Your Amazon order #112-4829301-7762534 (1 item — "USB-C Cable, 6ft") has shipped and will arrive on Thursday.
+
+Track your package in the Amazon app — no action is required from you.
+
+— Amazon
+
+=====
+
+[SAFE — expected]
+Subject: Annual leave approved — Dec 18–22
+From: hr-notifications@yourcompany.com
+
+Hi Mohamed,
+
+Your annual leave request for December 18 to December 22 has been approved by your manager.
+
+Please see the HR portal for the full details and your remaining leave balance.
+
+— HR Team
+
+# ===== AMBIGUOUS (3) — useful for showing the SUSPICIOUS amber band =====
+
+[AMBIGUOUS — expected SUSPICIOUS or PHISHING]
+Subject: Document shared with you — please review
+From: drive-share@docs-secure-share.com
+
+A document titled "Q4_Budget_FINAL.pdf" has been shared with you.
+
+To view, sign in with your work email here: https://docs-secure-share.com/view/8839
+
+This document will expire in 7 days.
+
+=====
+
+[AMBIGUOUS — expected SUSPICIOUS]
+Subject: Reset your password
+From: noreply@accounts-helpdesk.com
+
+We received a request to reset your password. If this was you, click here:
+
+https://accounts-helpdesk.com/reset?token=jx72k3
+
+If this was not you, you can ignore this email.
+
+=====
+
+[AMBIGUOUS — expected SUSPICIOUS]
+Subject: Invoice INV-08842 attached
+From: billing@vendor-payments-portal.com
+
+Please find attached invoice INV-08842 for services rendered last month.
+
+To view and pay, click here: http://vendor-payments-portal.com/inv/08842
+
+Best regards,
+Accounts Team

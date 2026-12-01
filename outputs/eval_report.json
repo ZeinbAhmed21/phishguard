@@ -1,0 +1,589 @@
+{
+  "cases": 20,
+  "correct": 19,
+  "verdict_accuracy": 0.95,
+  "labels": [
+    "phishing",
+    "spam",
+    "safe"
+  ],
+  "confusion_matrix": [
+    [
+      9,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      9
+    ]
+  ],
+  "classification_report": {
+    "phishing": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1-score": 0.9473684210526315,
+      "support": 9.0
+    },
+    "spam": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "safe": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "accuracy": 0.95,
+    "macro avg": {
+      "precision": 0.9666666666666667,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.871345029239766,
+      "support": 20.0
+    },
+    "weighted avg": {
+      "precision": 0.9550000000000001,
+      "recall": 0.95,
+      "f1-score": 0.9429824561403508,
+      "support": 20.0
+    }
+  },
+  "per_mode": {
+    "email": {
+      "cases": 10,
+      "correct": 9,
+      "accuracy": 0.9,
+      "mean_keyword_overlap": 0.8396
+    },
+    "url": {
+      "cases": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "mean_keyword_overlap": 0.9016
+    }
+  },
+  "keyword_overlap_mean": 0.8706,
+  "cases_detail": [
+    {
+      "id": "EVAL-EMAIL-001",
+      "mode": "email",
+      "input": "URGENT: Your PayPal account will be suspended in 24 hours. Click here immediately to verify your identity and avoid permanent closure: http://paypa1-secure-login.com/verify. Failure to act will result in loss of all funds.",
+      "expected_verdict": "phishing",
+      "predicted_class": "phishing",
+      "verdict": "PHISHING",
+      "confidence": 0.9108,
+      "probabilities": {
+        "phishing": 0.9108,
+        "safe": 0.0617,
+        "spam": 0.0275
+      },
+      "predicted_keywords": [
+        "urgent",
+        "suspended",
+        "24 hours",
+        "click here",
+        "immediately",
+        "verify your identity",
+        "permanent closure",
+        "login",
+        "failure to act",
+        "funds"
+      ],
+      "expected_keywords": [
+        "urgent",
+        "suspended",
+        "click here",
+        "verify",
+        "24 hours"
+      ],
+      "keyword_overlap": 0.4118,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-EMAIL-002",
+      "mode": "email",
+      "input": "Hi team, please find attached the agenda for tomorrow's project sync at 10:00 AM. Let me know if you need to reschedule. Thanks, Sara",
+      "expected_verdict": "safe",
+      "predicted_class": "safe",
+      "verdict": "SAFE",
+      "confidence": 0.9721,
+      "probabilities": {
+        "phishing": 0.0188,
+        "safe": 0.9721,
+        "spam": 0.0091
+      },
+      "predicted_keywords": [],
+      "expected_keywords": [],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-EMAIL-003",
+      "mode": "email",
+      "input": "WIN A FREE iPhone 15! You have been selected as today's lucky winner. Reply YES now to claim your prize. Limited slots available!!!",
+      "expected_verdict": "spam",
+      "predicted_class": "spam",
+      "verdict": "SPAM",
+      "confidence": 0.7022,
+      "probabilities": {
+        "phishing": 0.2132,
+        "safe": 0.0845,
+        "spam": 0.7022
+      },
+      "predicted_keywords": [
+        "win",
+        "free",
+        "winner",
+        "reply yes",
+        "claim your prize",
+        "limited"
+      ],
+      "expected_keywords": [
+        "win",
+        "free",
+        "reply yes",
+        "prize",
+        "limited"
+      ],
+      "keyword_overlap": 0.6667,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-EMAIL-004",
+      "mode": "email",
+      "input": "Dear customer, we detected unusual sign-in activity on your Microsoft account from Lagos, Nigeria. If this was not you, please secure your account by clicking the link below within 48 hours: http://microsft-account-secure.tk/login",
+      "expected_verdict": "phishing",
+      "predicted_class": "phishing",
+      "verdict": "PHISHING",
+      "confidence": 0.8,
+      "probabilities": {
+        "phishing": 0.8,
+        "safe": 0.1753,
+        "spam": 0.0247
+      },
+      "predicted_keywords": [
+        "dear customer",
+        "unusual sign-in",
+        "secure your account",
+        "click",
+        "within 48 hours",
+        "login"
+      ],
+      "expected_keywords": [
+        "unusual sign-in",
+        "secure your account",
+        "click",
+        "48 hours"
+      ],
+      "keyword_overlap": 0.6923,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-EMAIL-005",
+      "mode": "email",
+      "input": "Hello, your Amazon order #112-4829301-7762534 has shipped and will arrive on Thursday. Track your package in the Amazon app. No action is required.",
+      "expected_verdict": "safe",
+      "predicted_class": "safe",
+      "verdict": "SAFE",
+      "confidence": 0.4816,
+      "probabilities": {
+        "phishing": 0.4766,
+        "safe": 0.4816,
+        "spam": 0.0418
+      },
+      "predicted_keywords": [],
+      "expected_keywords": [],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-EMAIL-006",
+      "mode": "email",
+      "input": "Congratulations! You've won $1,000,000 in the international lottery. To claim your funds, send your full name, address, and bank account details to claims-dept@intl-lottery-uk.org immediately.",
+      "expected_verdict": "phishing",
+      "predicted_class": "phishing",
+      "verdict": "PHISHING",
+      "confidence": 0.7168,
+      "probabilities": {
+        "phishing": 0.7168,
+        "safe": 0.1614,
+        "spam": 0.1217
+      },
+      "predicted_keywords": [
+        "congratulations",
+        "won",
+        "lottery",
+        "claim",
+        "funds",
+        "bank account",
+        "immediately"
+      ],
+      "expected_keywords": [
+        "congratulations",
+        "won",
+        "claim",
+        "bank account",
+        "immediately"
+      ],
+      "keyword_overlap": 0.75,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-EMAIL-007",
+      "mode": "email",
+      "input": "Hi Ahmed, attached is the Q3 financial summary you requested. Let's discuss in our 1:1 on Friday. Regards, Mohamed",
+      "expected_verdict": "safe",
+      "predicted_class": "safe",
+      "verdict": "SAFE",
+      "confidence": 0.9496,
+      "probabilities": {
+        "phishing": 0.0426,
+        "safe": 0.9496,
+        "spam": 0.0078
+      },
+      "predicted_keywords": [],
+      "expected_keywords": [],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-EMAIL-008",
+      "mode": "email",
+      "input": "Your package could not be delivered today. Please update your delivery preferences and pay the $2.99 redelivery fee here: http://dhl-delivery-update.xyz/pay",
+      "expected_verdict": "phishing",
+      "predicted_class": "phishing",
+      "verdict": "PHISHING",
+      "confidence": 0.8,
+      "probabilities": {
+        "phishing": 0.8,
+        "safe": 0.1921,
+        "spam": 0.0079
+      },
+      "predicted_keywords": [
+        "could not be delivered",
+        "pay",
+        "redelivery fee"
+      ],
+      "expected_keywords": [
+        "could not be delivered",
+        "redelivery fee",
+        "pay",
+        "update"
+      ],
+      "keyword_overlap": 0.875,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-EMAIL-009",
+      "mode": "email",
+      "input": "GET RICH QUICK! Learn the secret 3-step formula that made me $50,000 last month working from home. Join my masterclass for FREE today only!",
+      "expected_verdict": "spam",
+      "predicted_class": "phishing",
+      "verdict": "PHISHING",
+      "confidence": 0.7014,
+      "probabilities": {
+        "phishing": 0.7014,
+        "safe": 0.2747,
+        "spam": 0.0239
+      },
+      "predicted_keywords": [
+        "get rich quick",
+        "secret",
+        "free",
+        "today only"
+      ],
+      "expected_keywords": [
+        "get rich quick",
+        "secret",
+        "free",
+        "today only"
+      ],
+      "keyword_overlap": 1.0,
+      "pass": false,
+      "error_hypothesis": "Prize / urgency wording overlaps with phishing vocabulary; the model has far fewer spam examples than phishing ones."
+    },
+    {
+      "id": "EVAL-EMAIL-010",
+      "mode": "email",
+      "input": "Reminder: Your annual leave request for Dec 18-22 has been approved by your manager. Please see HR portal for details.",
+      "expected_verdict": "safe",
+      "predicted_class": "safe",
+      "verdict": "SAFE",
+      "confidence": 0.8223,
+      "probabilities": {
+        "phishing": 0.1627,
+        "safe": 0.8223,
+        "spam": 0.015
+      },
+      "predicted_keywords": [],
+      "expected_keywords": [],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-URL-001",
+      "mode": "url",
+      "input": "http://paypa1-secure-login.com/verify-account",
+      "expected_verdict": "phishing",
+      "predicted_class": "phishing",
+      "verdict": "PHISHING",
+      "confidence": 0.99,
+      "probabilities": {
+        "phishing": 0.99,
+        "safe": 0.0,
+        "spam": 0.02
+      },
+      "predicted_keywords": [
+        "typosquat",
+        "brand-lookalike",
+        "hyphen-heavy"
+      ],
+      "expected_keywords": [
+        "typosquat",
+        "brand-lookalike",
+        "hyphen-heavy"
+      ],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-URL-002",
+      "mode": "url",
+      "input": "https://www.github.com/microsoft/vscode",
+      "expected_verdict": "safe",
+      "predicted_class": "safe",
+      "verdict": "SAFE",
+      "confidence": 0.9,
+      "probabilities": {
+        "phishing": 0.08,
+        "safe": 0.9,
+        "spam": 0.02
+      },
+      "predicted_keywords": [],
+      "expected_keywords": [],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-URL-003",
+      "mode": "url",
+      "input": "http://192.168.45.122/login.php?user=admin",
+      "expected_verdict": "phishing",
+      "predicted_class": "phishing",
+      "verdict": "PHISHING",
+      "confidence": 0.85,
+      "probabilities": {
+        "phishing": 0.85,
+        "safe": 0.13,
+        "spam": 0.02
+      },
+      "predicted_keywords": [
+        "ip-host",
+        "login-path",
+        "no-https"
+      ],
+      "expected_keywords": [
+        "ip-host",
+        "no-https",
+        "login-path"
+      ],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-URL-004",
+      "mode": "url",
+      "input": "https://docs.google.com/document/d/1abc/edit",
+      "expected_verdict": "safe",
+      "predicted_class": "safe",
+      "verdict": "SAFE",
+      "confidence": 0.9,
+      "probabilities": {
+        "phishing": 0.08,
+        "safe": 0.9,
+        "spam": 0.02
+      },
+      "predicted_keywords": [],
+      "expected_keywords": [],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-URL-005",
+      "mode": "url",
+      "input": "http://microsft-account-secure.tk/recover",
+      "expected_verdict": "phishing",
+      "predicted_class": "phishing",
+      "verdict": "PHISHING",
+      "confidence": 0.99,
+      "probabilities": {
+        "phishing": 0.99,
+        "safe": 0.0,
+        "spam": 0.02
+      },
+      "predicted_keywords": [
+        "typosquat",
+        "brand-lookalike",
+        "suspicious-tld"
+      ],
+      "expected_keywords": [
+        "typosquat",
+        "suspicious-tld",
+        "brand-lookalike"
+      ],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-URL-006",
+      "mode": "url",
+      "input": "https://www.bbc.com/news/technology",
+      "expected_verdict": "safe",
+      "predicted_class": "safe",
+      "verdict": "SAFE",
+      "confidence": 0.9,
+      "probabilities": {
+        "phishing": 0.08,
+        "safe": 0.9,
+        "spam": 0.02
+      },
+      "predicted_keywords": [],
+      "expected_keywords": [],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-URL-007",
+      "mode": "url",
+      "input": "http://apple-id-verification-required-now.com/auth",
+      "expected_verdict": "phishing",
+      "predicted_class": "phishing",
+      "verdict": "PHISHING",
+      "confidence": 0.95,
+      "probabilities": {
+        "phishing": 0.95,
+        "safe": 0.03,
+        "spam": 0.02
+      },
+      "predicted_keywords": [
+        "brand-lookalike",
+        "hyphen-heavy",
+        "login-path"
+      ],
+      "expected_keywords": [
+        "brand-lookalike",
+        "hyphen-heavy",
+        "urgency-in-host"
+      ],
+      "keyword_overlap": 0.4444,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-URL-008",
+      "mode": "url",
+      "input": "https://stackoverflow.com/questions/12345/python-list-comprehension",
+      "expected_verdict": "safe",
+      "predicted_class": "safe",
+      "verdict": "SAFE",
+      "confidence": 0.9,
+      "probabilities": {
+        "phishing": 0.08,
+        "safe": 0.9,
+        "spam": 0.02
+      },
+      "predicted_keywords": [],
+      "expected_keywords": [],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-URL-009",
+      "mode": "url",
+      "input": "http://bankofamerica.com.secure-login-portal.ru/account",
+      "expected_verdict": "phishing",
+      "predicted_class": "phishing",
+      "verdict": "PHISHING",
+      "confidence": 0.99,
+      "probabilities": {
+        "phishing": 0.99,
+        "safe": 0.0,
+        "spam": 0.02
+      },
+      "predicted_keywords": [
+        "subdomain-spoof",
+        "brand-in-subdomain",
+        "brand-lookalike"
+      ],
+      "expected_keywords": [
+        "subdomain-spoof",
+        "suspicious-tld",
+        "brand-in-subdomain"
+      ],
+      "keyword_overlap": 0.5714,
+      "pass": true,
+      "error_hypothesis": null
+    },
+    {
+      "id": "EVAL-URL-010",
+      "mode": "url",
+      "input": "https://www.linkedin.com/in/some-profile",
+      "expected_verdict": "safe",
+      "predicted_class": "safe",
+      "verdict": "SAFE",
+      "confidence": 0.9,
+      "probabilities": {
+        "phishing": 0.08,
+        "safe": 0.9,
+        "spam": 0.02
+      },
+      "predicted_keywords": [],
+      "expected_keywords": [],
+      "keyword_overlap": 1.0,
+      "pass": true,
+      "error_hypothesis": null
+    }
+  ],
+  "error_analysis": [
+    {
+      "id": "EVAL-EMAIL-009",
+      "mode": "email",
+      "input": "GET RICH QUICK! Learn the secret 3-step formula that made me $50,000 last month working from home. Join my masterclass for FREE today only!",
+      "expected": "spam",
+      "predicted": "phishing",
+      "verdict": "PHISHING",
+      "confidence": 0.7014,
+      "probabilities": {
+        "phishing": 0.7014,
+        "safe": 0.2747,
+        "spam": 0.0239
+      },
+      "hypothesis": "Prize / urgency wording overlaps with phishing vocabulary; the model has far fewer spam examples than phishing ones."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# data and model binaries stay out of git
+data/phishing_emails.csv
+data/sms_spam.tsv
+data/scan_history.csv
+models/*.joblib
+outputs/run_logs.jsonl
+
+# notebooks and editors
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
