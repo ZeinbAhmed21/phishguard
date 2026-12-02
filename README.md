@@ -1,5 +1,10 @@
 # PhishGuard
 
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=2b2b2b&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&labelColor=2b2b2b&logo=scikitlearn&logoColor=white" alt="scikit--learn">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&labelColor=2b2b2b&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/NLP-6f42c1?style=flat-square&labelColor=2b2b2b" alt="NLP"></p>
+
 **Paste a suspicious email, SMS or URL - get a verdict, a confidence score and the exact words that drove the call.**
 
 A classical-ML phishing triage app built with Python, scikit-learn and Streamlit.
